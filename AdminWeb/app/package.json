@@ -10,7 +10,7 @@
     "@testing-library/user-event": "^13.5.0",
     "antd": "^5.22.2",
     "antd-style": "^3.7.1",
-    "axios": "^1.7.7",
+    "axios": "^1.13.5",
     "chart.js": "^4.4.6",
     "chartjs-plugin-datalabels": "^2.2.0",
     "flowbite": "^2.5.2",
